@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>task-4</title>
+    <style>
+      .container {
+        width: 1120px;
+        height: 820px;
+      }
+      .card-container {
+        display: flex;
+        gap: 20px;
+        margin-top: 20px;
+        border: 1px solid red;
+        border-radius: 10px;
+        padding: 10px;
+      }
+      .card-container img {
+        width: 450px;
+        height: auto;
+      }
+      button {
+        background-color: green;
+        color: white;
+        padding: 10px 40px;
+        border: none;
+      }
+
+      @media screen and (max-width: 576px) {
+        .card-container {
+          flex-direction: column;
+        }
+        .container {
+          width: 100%;
+        }
+        .card-container img {
+          width: 100%;
+        }
+      }
+      @media screen and (min-width: 576px) and (max-width: 992px) {
+        .card-container {
+          flex-direction: column;
+        }
+        .container {
+          width: 100%;
+        }
+        .card-container img {
+          width: 350px;
+          height: 350px;
+          margin: 0 auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card-container">
+        <img src="imges/images.jpg" alt="" />
+        <div class="text">
+          <h2>My Favroute Food</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio,
+            illum corrupti. Possimus itaque odio cupiditate provident?
+          </p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+      <div class="card-container">
+        <img src="imges/images.jpg" alt="" />
+        <div class="text">
+          <h2>My Favroute Food</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio,
+            illum corrupti. Possimus itaque odio cupiditate provident?
+          </p>
+          <button>Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
